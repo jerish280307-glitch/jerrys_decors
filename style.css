@@ -1,0 +1,389 @@
+/* --- Google Font Import --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@400;500;600&display=swap');
+
+/* --- Root Variables (Your Royal & Colorful Palette) --- */
+:root {
+    --color-primary: #0a2342; /* Deep Navy Blue */
+    --color-primary-dark: #051424;
+    --color-gold: #d4af37;
+    --color-gold-dark: #b89830;
+    --color-accent: #800020; /* Maroon */
+    --color-light: #f8f9fa;
+    --color-text: #333;
+    --color-white: #ffffff;
+
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+
+    --shadow-sm: 0 0.125rem 0.25rem rgba(0,0,0,0.075);
+    --shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+/* --- Global Styles --- */
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.section-padding {
+    padding: 80px 0;
+}
+
+.section-title {
+    color: var(--color-primary-dark);
+    font-weight: 900;
+}
+
+.text-gold {
+    color: var(--color-gold);
+}
+
+/* --- Top Bar (Your Request) --- */
+.top-bar {
+    background-color: var(--color-accent);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background-color: var(--color-primary);
+    padding: 1rem 0;
+}
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-white);
+}
+.navbar-brand:hover {
+    color: var(--color-gold);
+}
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem !important;
+}
+.nav-link.active,
+.nav-link:hover {
+    color: var(--color-gold) !important;
+}
+
+/* --- Custom Buttons --- */
+.btn-gold {
+    background-color: var(--color-gold);
+    border-color: var(--color-gold);
+    color: var(--color-primary-dark);
+    font-family: var(--font-body);
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.btn-gold:hover {
+    background-color: var(--color-gold-dark);
+    border-color: var(--color-gold-dark);
+    color: var(--color-primary-dark);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.btn-gold-outline {
+    background-color: transparent;
+    border: 2px solid var(--color-gold);
+    color: var(--color-gold);
+    font-family: var(--font-body);
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.btn-gold-outline:hover {
+    background-color: var(--color-gold);
+    color: var(--color-primary-dark);
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    min-height: 90vh;
+    /* !!! IMPORTANT: Replace this with your own image !!! */
+    background: url('https://via.placeholder.com/1920x1080.png?text=Jerrys+Decors+Hero+Image') no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(10, 35, 66, 0.8), rgba(10, 35, 66, 0.6));
+}
+.hero-section h1 {
+    font-weight: 900;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+.hero-section .lead {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+/* --- Page Header (for other pages) --- */
+.page-header {
+    min-height: 40vh;
+    background: url('https://via.placeholder.com/1920x500.png?text=Royal+Pattern') no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+.page-header h1 {
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* --- Service Cards --- */
+.service-icon {
+    font-size: 3rem;
+    color: var(--color-gold);
+    margin-bottom: 1rem;
+}
+.service-card {
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-sm);
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+/* --- Gallery Page --- */
+.filter-buttons .btn {
+    margin: 0 5px;
+}
+.filter-buttons .btn.active {
+    background-color: var(--color-gold);
+    color: var(--color-primary-dark);
+}
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+.gallery-card img {
+    transition: transform 0.4s ease;
+}
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(10, 35, 66, 0.0), rgba(10, 35, 66, 0.9));
+    opacity: 0;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+}
+.gallery-content {
+    color: var(--color-white);
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+.gallery-card:hover .gallery-overlay {
+    opacity: 1;
+}
+.gallery-card:hover .gallery-content {
+    transform: translateY(0);
+}
+.gallery-card:hover img {
+    transform: scale(1.05);
+}
+.gallery-content h5 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+.gallery-content .rating {
+    color: var(--color-gold);
+    font-size: 0.9rem;
+}
+.gallery-content .price {
+    font-weight: 500;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+/* --- FAQ / Reviews --- */
+.quote-container .fa-quote-left {
+    opacity: 0.8;
+}
+.accordion-button {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+}
+.accordion-button:not(.collapsed) {
+    background-color: var(--color-light);
+    color: var(--color-accent);
+}
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+}
+
+/* --- Contact Page --- */
+.contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+.contact-info i {
+    color: var(--color-gold);
+    margin-right: 15px;
+    width: 20px;
+    text-align: center;
+}
+.social-icon-lg {
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+.social-icon-lg:hover {
+    color: var(--color-gold);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--color-primary-dark);
+}
+.footer-link {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.footer-link:hover {
+    color: var(--color-gold);
+}
+.social-icon {
+    color: var(--color-white);
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+.social-icon:hover {
+    color: var(--color-gold);
+}
+/* --- New Gallery Card Styles (for user request) --- */
+/* This styles the new cards on gallery.html */
+
+.gallery-card-new {
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    background-color: #fff; /* Ensures white background */
+}
+
+.gallery-card-new:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow); /* Uses the shadow from your root variables */
+}
+
+.gallery-card-new .card-img-top {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.gallery-card-new .card-body {
+    background-color: var(--color-white);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.gallery-card-new .card-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--color-primary-dark);
+}
+
+.gallery-card-new .card-text {
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    color: var(--color-text);
+    flex-grow: 1; /* This is important: it makes the content fill space, pushing rating/price to the bottom */
+    margin-bottom: 1rem;
+}
+
+.gallery-card-new .rating {
+    color: var(--color-gold);
+    font-size: 0.9rem;
+}
+
+.gallery-card-new .price {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--color-accent); /* Using your royal accent color */
+}
+
+/* This is the old gallery style. We leave it for the home page preview */
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: var(--shadow-sm);
+    cursor: pointer;
+}
+.gallery-card img {
+    transition: transform 0.4s ease;
+}
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(10, 35, 66, 0.0), rgba(10, 35, 66, 0.9));
+    opacity: 0;
+    transition: all 0.4s ease;
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+}
+.gallery-content {
+    color: var(--color-white);
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+.gallery-card:hover .gallery-overlay {
+    opacity: 1;
+}
+.gallery-card:hover .gallery-content {
+    transform: translateY(0);
+}
+.gallery-card:hover img {
+    transform: scale(1.05);
+}
+.gallery-content h5 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+.gallery-content .rating {
+    color: var(--color-gold);
+    font-size: 0.9rem;
+}
+.gallery-content .price {
+    font-weight: 500;
+    font-size: 1rem;
+    margin-top: 5px;
+}
